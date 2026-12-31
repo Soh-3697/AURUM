@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurum — accessories and event essentials.">
+  <title>AURUM | Accessories & Event Edit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement">THE DETAILS MAKE THE MOMENT <span>✦</span> CURATED ACCESSORIES & EVENT FINISHING TOUCHES</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aurum home"><span class="brand-mark">A</span><span>AURUM<small>THE ART OF THE OCCASION</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button" id="searchToggle" aria-label="Search">⌕</button><button class="cart-button" id="cartOpen">Bag <span id="cartCount">0</span></button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow">MAKE EVERY MOMENT MATTER</p><h1>Little details.<br><em>Lasting impressions.</em></h1><p class="hero-text">Thoughtfully selected accessories and event essentials for celebrations worth remembering.</p><a class="button button-gold" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note"><span class="note-line"></span> CURATED WITH INTENTION</div></div>
+      <div class="hero-image"><div class="hero-image-overlay"><span>THE EVENT EDIT</span><b>01 / 03</b></div></div>
+      <div class="hero-side-label">AURUM — EST. 2024</div>
+    </section>
+    <section class="trust-strip"><span>✦ CONSIDERED DESIGN</span><span>✦ EVENT-READY FINISHES</span><span>✦ PIECES WITH PRESENCE</span></section>
+    <section class="section shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE AURUM SELECTION</p><h2>Find your <em>finishing touch.</em></h2></div><p>From everyday accents to the pieces that bring a room together.</p></div>
+      <div class="shop-toolbar"><div class="filters" id="filters"><button class="filter active" data-category="all">All pieces</button><button class="filter" data-category="accessories">Accessories</button><button class="filter" data-category="events">Event essentials</button><button class="filter" data-category="gifts">Gifts</button></div><label class="sort-label">SORT <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <section class="editorial" id="collections"><div class="editorial-image"></div><div class="editorial-copy"><p class="eyebrow">A MOMENT, BEAUTIFULLY MADE</p><h2>Set the scene.<br><em>Make it yours.</em></h2><p>Explore thoughtful details for intimate dinners, milestone celebrations, and everything in between.</p><a href="#shop" class="text-link">SHOP THE EVENT EDIT <span>↗</span></a></div></section>
+    <section class="story-section" id="story"><p class="eyebrow">THE AURUM POINT OF VIEW</p><h2>Good taste is in<br><em>the details.</em></h2><p>We believe the right finishing touch can turn an ordinary day into a story worth telling. Aurum brings together expressive accessories, considered gifts, and event details chosen to make every gathering feel special.</p></section>
+    <section class="newsletter"><div><p class="eyebrow">A LITTLE SOMETHING SPECIAL</p><h2>Notes from <em>Aurum.</em></h2><p>New arrivals, event inspiration, and thoughtful ideas — occasionally.</p></div><form id="newsletterForm"><input type="email" id="newsletterEmail" placeholder="Your email address" required><button class="button button-gold" type="submit">Join the list ↗</button></form></section>
+  </main>
+  <footer id="contact"><a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span>AURUM<small>THE ART OF THE OCCASION</small></span></a><p>Accessories and event details, thoughtfully selected.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="mailto:hello@aurum.example">Email us</a></div><small>© <span id="year"></span> AURUM. DEMO STORE.</small></footer>
+  <div class="search-panel" id="searchPanel"><button class="close-button" id="searchClose">×</button><label for="searchInput">SEARCH THE COLLECTION</label><input id="searchInput" placeholder="Try: candle, clutch, table..."><p id="searchHint">Type to find a piece.</p></div>
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₦0</strong></div><p class="cart-disclaimer">Delivery and final payment are arranged directly. This is a demo checkout.</p><button class="button button-gold checkout-button" id="checkoutButton">Continue to checkout ↗</button></div></aside>
+  <div class="modal-backdrop" id="checkoutModal"><div class="checkout-modal"><button class="close-button modal-close" id="modalClose">×</button><p class="eyebrow">DEMO CHECKOUT</p><h2>Make it <em>official.</em></h2><p class="modal-intro">Enter your details to create a sample order. No payment will be collected.</p><form id="checkoutForm"><label>Full name<input name="name" required placeholder="Your name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>Delivery notes <textarea name="notes" placeholder="Optional details"></textarea></label><div class="modal-total"><span>Order total</span><strong id="modalTotal">₦0</strong></div><button class="button button-gold" type="submit">Place demo order ↗</button></form></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body></html>
